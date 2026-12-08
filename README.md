@@ -1,1 +1,2 @@
 # git-05-practice
+GitHubの基本操作と同期の練習
